@@ -21,7 +21,10 @@ body {
   color: var(--dark);
   overflow-x: hidden;
 }
-
+#hero{
+  position: relative;
+  top:10rem;
+}
 .loading-screen {
   display: flex;
   flex-direction: column;
